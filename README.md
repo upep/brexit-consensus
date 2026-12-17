@@ -7,7 +7,6 @@ This project analyses a [Pol.is](https://pol.is) conversation about Brexit. Part
 The repository contains:
 
 - the analysis notebook (`brexit_rq1_consensus.ipynb`)
-- the project poster (`<poster-file>`)
 - an interactive HTML interface for exploring the results (`<index.html>`)
 
 ---
@@ -114,7 +113,6 @@ The two CSVs feed the HTML interface.
 ```
 .
 ├── brexit_rq1_consensus.ipynb   # full analysis
-├── <poster-file>                # project poster
 ├── <index.html>                 # interactive UI
 └── README.md
 ```
